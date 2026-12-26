@@ -1,0 +1,13 @@
+{
+  "format": "kairo-catalog/1",
+  "apps": [
+    {
+      "id": "kairo.contador",
+      "name": "Kairo Contador",
+      "version": "1.0.0",
+      "description": "Contador simples para testar o instalador.",
+      "icon": "apps/contador/icon.png",
+      "package": "apps/contador/contador.kapp"
+    }
+  ]
+}
